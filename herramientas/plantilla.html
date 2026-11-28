@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Informática Administrativa UNAH · comunidad de estudiantes</title>
+  <meta name="description" content="Cursos gratis de SQL, redes, auditoría y ciberseguridad hechos por estudiantes de Informática Administrativa de la UNAH. Con ejercicios que se corrigen solos.">
+  <meta name="theme-color" content="#0a1238">
+  <link rel="icon" href="img/logo-512.png">
+  <link rel="canonical" href="{{SITIO}}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_HN">
+  <meta property="og:site_name" content="Informática Administrativa UNAH">
+  <meta property="og:title" content="Informática Administrativa UNAH">
+  <meta property="og:description" content="Cursos gratis de SQL, redes, auditoría y ciberseguridad, hechos por estudiantes. Con ejercicios que se corrigen solos.">
+  <meta property="og:url" content="{{SITIO}}">
+  <meta property="og:image" content="{{SITIO}}img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sello de la comunidad y los cuatro cursos: SQL, redes, auditoría y ciberseguridad">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="./"><img src="img/logo-512.png" alt="" width="36" height="36"> Informática Administrativa UNAH</a>
+    <nav>
+      <a href="#cursos">Cursos</a>
+      <a href="#practicar">Practicar</a>
+      <a href="#sumate">Sumate</a>
+      <a class="gh" href="{{ORG}}">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div>
+        <p class="ceja">Comunidad de estudiantes · UNAH CU</p>
+        <h1>Lo que vemos en la carrera, para practicarlo de verdad.</h1>
+        <p class="bajada">Cursos gratis de SQL, redes, auditoría y ciberseguridad, en español y con una empresa hondureña de práctica.
+          Se leen desde el navegador, sin instalar nada, y los de SQL y redes corrigen tus respuestas solos.</p>
+        <div class="acciones">
+          <a class="boton" href="#cursos">Ver los cursos</a>
+          <a class="boton claro" href="{{ORG}}">Seguir en GitHub</a>
+        </div>
+        <ul class="cifras">
+          <li><strong>4</strong> cursos</li>
+          <li><strong>{{TOTAL}}</strong> temas</li>
+          <li><strong>62</strong> recursos</li>
+          <li><strong>0</strong> lempiras</li>
+        </ul>
+      </div>
+      <img class="sello-grande" src="img/logo-512.png" alt="Sello de la comunidad Informática Administrativa UNAH" width="320" height="320">
+    </section>
+
+    <section id="cursos">
+      <h2>Cursos</h2>
+      <p class="intro">Cada tema trae la teoría, ejemplos, diez ejercicios y sus soluciones, todo en una carpeta.
+        Todos usan la misma empresa inventada, Comercial El Guayabo: la base del curso de SQL es la que se audita en auditoría,
+        y la red del curso de redes es la que se protege en ciberseguridad.</p>
+      <div class="cursos">
+{{TARJETAS}}
+      </div>
+    </section>
+
+    <section id="directo">
+      <h2>Empezá por aquí</h2>
+      <p class="intro">Lo que más se busca antes de un examen, directo al contenido.</p>
+      <ul class="directos">
+{{DIRECTOS}}
+      </ul>
+    </section>
+
+    <section id="practicar" class="practicar">
+      <h2>Practicar con revisión automática</h2>
+      <ol class="pasos">
+        <li><strong>Hacé tu copia.</strong> En el curso de SQL o de redes, botón verde "Use this template" y "Create a new repository". También sirve un fork.</li>
+        <li><strong>Resolvé los ejercicios</strong> en tu copia, desde tu compu o en Codespaces, que abre un VS Code en el navegador sin instalar nada.</li>
+        <li><strong>Hacé commit y push.</strong> GitHub corre el revisor y en la pestaña "Actions" ves verde o rojo con el detalle de cada ejercicio, sin que te dé la solución.</li>
+      </ol>
+    </section>
+
+    <section id="sumate">
+      <h2>Sumate</h2>
+      <div class="sumate">
+        <a href="https://github.com/orgs/informatica-administrativa-unah/discussions"><strong>Preguntá</strong> en Discussions. La respuesta le queda a quien venga después.</a>
+        <a href="{{ORG}}/.github/blob/main/profile/README.md#cómo-contribuir"><strong>Aportá</strong> un ejercicio, un arreglo o un enlace. No hace falta saber mucho.</a>
+        <a href="{{ORG}}"><strong>Seguí la comunidad</strong> o dale una estrella a un curso. Así le llega a más compañeros.</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>No es una cuenta oficial de la UNAH: no la administra la universidad, ni la facultad, ni ningún docente. La armamos estudiantes.
+      El material se escribió con ayuda de IA a partir de los temas de la carrera y la comunidad lo revisa: si ves un error, avisá con un issue.</p>
+    <p>Licencia MIT · <a href="{{ORG}}">github.com/informatica-administrativa-unah</a></p>
+  </footer>
+</body>
+</html>
