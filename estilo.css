@@ -132,3 +132,6 @@ footer a { color: var(--celeste); }
   .cifras strong { font-size: 1.4rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .curso { transition: none; } }
+
+.cifras .gasto { max-width: 15rem; line-height: 1.35; }
+@media (max-width: 760px) { .cifras .gasto { grid-column: 1 / -1; max-width: none; } }

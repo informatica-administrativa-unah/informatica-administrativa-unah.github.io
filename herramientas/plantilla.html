@@ -38,8 +38,7 @@
       <div>
         <p class="ceja">Comunidad de estudiantes · UNAH CU</p>
         <h1>Lo que vemos en la carrera, para practicarlo <em>de verdad.</em></h1>
-        <p class="bajada">Cursos gratis de SQL, redes, auditoría y ciberseguridad, en español y con una empresa hondureña de práctica.
-          Se leen desde el navegador, sin instalar nada, y los de SQL y redes corrigen tus respuestas solos.</p>
+        <p class="bajada">SQL, redes, auditoría y ciberseguridad. Gratis, en español y desde el navegador.</p>
         <div class="acciones">
           <a class="boton" href="#cursos">Ver los cursos</a>
           <a class="boton claro" href="{{ORG}}">Seguir en GitHub</a>
@@ -48,7 +47,7 @@
           <li class="vidrio"><strong>4</strong> cursos</li>
           <li class="vidrio"><strong>{{TOTAL}}</strong> temas</li>
           <li class="vidrio"><strong>62</strong> recursos</li>
-          <li class="vidrio"><strong>0</strong> lempiras</li>
+          <li class="vidrio gasto"><strong>L 0</strong> invertidos, solo una coca y una semita</li>
         </ul>
       </div>
       <img class="sello-grande" src="img/logo-asociacion.jpg" alt="Logo de la Asociación Estudiantil Informática, UNAH CU" width="320" height="320">
@@ -56,9 +55,7 @@
 
     <section id="cursos">
       <h2>Cursos</h2>
-      <p class="intro">Cada tema trae la teoría, ejemplos, diez ejercicios y sus soluciones, todo en una carpeta.
-        Todos usan la misma empresa inventada, Comercial El Guayabo: la base del curso de SQL es la que se audita en auditoría,
-        y la red del curso de redes es la que se protege en ciberseguridad.</p>
+      <p class="intro">Teoría, ejemplos, ejercicios y soluciones en cada tema.</p>
       <div class="cursos">
 {{TARJETAS}}
       </div>
@@ -66,34 +63,32 @@
 
     <section id="directo">
       <h2>Empezá por aquí</h2>
-      <p class="intro">Lo que más se busca antes de un examen, directo al contenido.</p>
       <ul class="directos">
 {{DIRECTOS}}
       </ul>
     </section>
 
     <section id="practicar" class="practicar">
-      <h2>Practicar con revisión automática</h2>
+      <h2>Practicá con revisión automática</h2>
       <ol class="pasos">
-        <li class="vidrio"><strong>Hacé tu copia.</strong> En el curso de SQL o de redes, botón verde "Use this template" y "Create a new repository". También sirve un fork.</li>
-        <li class="vidrio"><strong>Resolvé los ejercicios</strong> en tu copia, desde tu compu o en Codespaces, que abre un VS Code en el navegador sin instalar nada.</li>
-        <li class="vidrio"><strong>Hacé commit y push.</strong> GitHub corre el revisor y en la pestaña "Actions" ves verde o rojo con el detalle de cada ejercicio, sin que te dé la solución.</li>
+        <li><strong>Copiá el curso</strong> con "Use this template".</li>
+        <li><strong>Resolvé</strong> los ejercicios en tu copia.</li>
+        <li><strong>Hacé push</strong> y en "Actions" ves qué está bien.</li>
       </ol>
     </section>
 
     <section id="sumate">
       <h2>Sumate</h2>
       <div class="sumate">
-        <a href="https://github.com/orgs/informatica-administrativa-unah/discussions"><strong>Preguntá</strong> en Discussions. La respuesta le queda a quien venga después.</a>
-        <a href="{{ORG}}/.github/blob/main/profile/README.md#cómo-contribuir"><strong>Aportá</strong> un ejercicio, un arreglo o un enlace. No hace falta saber mucho.</a>
-        <a href="{{ORG}}"><strong>Seguí la comunidad</strong> o dale una estrella a un curso. Así le llega a más compañeros.</a>
+        <a href="https://github.com/orgs/informatica-administrativa-unah/discussions"><strong>Preguntá</strong> en Discussions.</a>
+        <a href="{{ORG}}/.github/blob/main/profile/README.md#cómo-contribuir"><strong>Aportá</strong> un ejercicio o un arreglo.</a>
+        <a href="{{ORG}}"><strong>Seguinos</strong> y dale una estrella.</a>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>No es una cuenta oficial de la UNAH: no la administra la universidad, ni la facultad, ni ningún docente. La armamos estudiantes.
-      El material lo revisa la comunidad: si ves un error, avisá con un issue.</p>
+    <p>Hecho por estudiantes. No es una cuenta oficial de la UNAH. ¿Viste un error? Avisá con un issue.</p>
     <p>Licencia MIT · <a href="{{ORG}}">github.com/informatica-administrativa-unah</a></p>
   </footer>
 </body>

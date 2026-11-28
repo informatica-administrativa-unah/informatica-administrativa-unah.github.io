@@ -17,17 +17,13 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 
 CURSOS = [
     ("sql-de-cero-a-avanzado", "SQL de cero a avanzado", "sql",
-     "Consultas reales sobre la base de una empresa hondureña de práctica, con ventas, inventario y planilla en lempiras. "
-     "Un revisor corrige tus respuestas solo.", True),
+     "Consultas sobre una empresa hondureña de práctica, en lempiras.", True),
     ("redes", "Redes", "redes",
-     "Del modelo OSI al diagnóstico de red, con subneteo y VLSM paso a paso, ejercicios que se revisan solos y "
-     "laboratorios para Packet Tracer.", True),
+     "Subneteo, VLSM y laboratorios de Packet Tracer.", True),
     ("auditoria-informatica", "Auditoría informática", "auditoria",
-     "Planeación, evidencias, hallazgos, riesgos y controles, informe y ética. Con plantillas y una auditoría "
-     "completa resuelta.", False),
+     "Plantillas y una auditoría completa resuelta.", False),
     ("ciberseguridad-e-iso-27002", "Ciberseguridad e ISO/IEC 27002", "seguridad",
-     "Principios, amenazas, riesgos, controles, contraseñas, respaldos e incidentes, con casos para resolver. "
-     "La norma explicada con nuestras palabras.", False),
+     "La norma explicada con casos para resolver.", False),
 ]
 
 DIRECTOS = [
@@ -66,8 +62,7 @@ def temas(repos, repo):
 
 RECURSOS = f"""      <article class="curso destacado">
     <header>""" + icono("recursos") + f"""<div><h3>Recursos gratis</h3><p class="cuenta">62 recursos</p></div></header>
-    <p>Libros, cursos y herramientas para programación, bases de datos, redes, web, Excel, Git y la búsqueda de trabajo.
-    Cada uno trae un ejercicio chico para probarlo el mismo día.</p>
+    <p>Libros, cursos y herramientas gratis para toda la carrera.</p>
     <a class="abrir" href="{ORG}/recursos">Abrir la lista</a>
   </article>"""
 
