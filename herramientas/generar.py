@@ -64,10 +64,18 @@ def temas(repos, repo):
     return filas
 
 
+RECURSOS = f"""      <article class="curso destacado">
+    <header>""" + icono("recursos") + f"""<div><h3>Recursos gratis</h3><p class="cuenta">62 recursos</p></div></header>
+    <p>Libros, cursos y herramientas para programación, bases de datos, redes, web, Excel, Git y la búsqueda de trabajo.
+    Cada uno trae un ejercicio chico para probarlo el mismo día.</p>
+    <a class="abrir" href="{ORG}/recursos">Abrir la lista</a>
+  </article>"""
+
+
 def main():
     repos = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "..").resolve()
     e = html.escape
-    tarjetas, total = [], 0
+    tarjetas, total = [RECURSOS], 0
     for repo, nombre, ico, desc, revisor in CURSOS:
         filas = temas(repos, repo)
         total += len(filas)
@@ -85,12 +93,6 @@ def main():
           </ol>
         </details>
         <a class="abrir" href="{ORG}/{repo}">Abrir el curso</a>
-      </article>""")
-    tarjetas.append(f"""      <article class="curso">
-        <header>{icono("recursos")}<div><h3>Recursos gratis</h3><p class="cuenta">62 recursos</p></div></header>
-        <p>Libros, cursos y herramientas para programación, bases de datos, redes, web, Excel, Git y la búsqueda de trabajo.
-        Cada uno trae un ejercicio chico para probarlo el mismo día.</p>
-        <a class="abrir" href="{ORG}/recursos">Abrir la lista</a>
       </article>""")
     directos = "\n".join(
         f'      <li><a href="{ORG}/{ruta}"><span class="area">{e(area)}</span>{e(t)}</a></li>'
